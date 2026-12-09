@@ -1,20 +1,20 @@
 {
-  "name": "microsoft_agents_a365_runtime",
-  "package": "microsoft-agents-a365-runtime",
-  "version": "1.0.0",
-  "title": "مكتبة microsoft_agents_a365_runtime — مكتبة docs للغة APL للغة APL",
-  "description": "مكتبة docs للغة APL. كلمات عربية للغة APL تلف حزمة docs.",
-  "entry": "microsoft_agents_a365_runtime_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "microsoft-agents-a365-runtime"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "microsoft_agents_a365_runtime"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-microsoft_agents_a365_runtime"
+ "name": "microsoft_agents_a365_runtime",
+ "package": "microsoft-agents-a365-runtime",
+ "version": "1.0.0",
+ "title": "مكتبة microsoft_agents_a365_runtime للغة APL",
+ "description": "مكتبة docs للغة APL. كلمات عربية للغة APL تلف حزمة docs.",
+ "entry": "microsoft_agents_a365_runtime_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "microsoft-agents-a365-runtime"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "microsoft_agents_a365_runtime"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-microsoft_agents_a365_runtime"
 }
