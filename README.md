@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة microsoft_agents_a365_runtime للغة APL
 
 مكتبة docs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `docs`.
